@@ -11,7 +11,9 @@ This privacy policy applies to the Islamic Calendar & Prayers mobile application
 We respect your privacy and are committed to protecting your personal data. This privacy policy explains what data our app collects, how we use it, and your rights regarding your data.
 
 **Developer:** Alhamry App
+
 **App Name:** Islamic Calendar & Prayers (Hijri-Gregorian Calendar)
+
 **Contact:** alhamri.developer@gmail.com
 
 ---
@@ -226,8 +228,10 @@ We recommend reviewing this policy periodically for any changes.
 If you have questions about this privacy policy or our data practices, please contact us:
 
 **Email:** alhamri.developer@gmail.com
+
 **App:** Islamic Calendar & Prayers (Hijri-Gregorian Calendar)
-**Google Play:** [[Your Google Play Store Link]](https://play.google.com/store/apps/details?id=com.alhamryApp.hijrimiladi_converter)
+
+**Google Play:** [[Islamic Calendar & Prayers (Hijri-Gregorian Calendar)]](https://play.google.com/store/apps/details?id=com.alhamryApp.hijrimiladi_converter)
 
 ---
 
