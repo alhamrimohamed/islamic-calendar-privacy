@@ -10,9 +10,9 @@ This privacy policy applies to the Islamic Calendar & Prayers mobile application
 
 We respect your privacy and are committed to protecting your personal data. This privacy policy explains what data our app collects, how we use it, and your rights regarding your data.
 
-**Developer:** [Your Name/Company Name]
+**Developer:** Alhamry App
 **App Name:** Islamic Calendar & Prayers (Hijri-Gregorian Calendar)
-**Contact:** [Your Email Address]
+**Contact:** alhamri.developer@gmail.com
 
 ---
 
@@ -25,12 +25,15 @@ We respect your privacy and are committed to protecting your personal data. This
 - Precise location (GPS coordinates) - only when you explicitly request it
 
 **How we collect it:**
-- You manually select your city from a dropdown list, OR
-- You click the "Get GPS Location" button and grant location permission
+You have multiple options to provide your location:
+- **Search by city name:** Enter your city name and we search online to find coordinates (requires internet connection)
+- **Use current GPS location:** Click "Get GPS Location" button and grant location permission
+- **Use default location:** Select Mecca, Saudi Arabia as default
 
 **Why we collect it:**
 - To calculate accurate prayer times based on your location
-- This is a core feature of the app
+- To show the correct Qibla direction (compass pointing to Mecca)
+- These are core features of the app
 
 **Where it's stored:**
 - All location data is stored locally on your device only
@@ -98,10 +101,11 @@ We want to be transparent about what we do NOT collect:
 ## How We Use Your Data
 
 ### Location Data
-- **Purpose:** Calculate accurate prayer times for your location
+- **Purpose:** Calculate accurate prayer times and show Qibla direction for your location
 - **Processing:** All calculations are done locally on your device
 - **Storage:** Stored in your device's local storage (SharedPreferences)
 - **Sharing:** Never shared with anyone
+- **Internet Usage:** Only used when you choose "Search by city name" to look up coordinates online
 
 ### Advertising ID
 - **Purpose:** Display personalized ads to free users
@@ -221,9 +225,9 @@ We recommend reviewing this policy periodically for any changes.
 
 If you have questions about this privacy policy or our data practices, please contact us:
 
-**Email:** [Your Email Address]
+**Email:** alhamri.developer@gmail.com
 **App:** Islamic Calendar & Prayers (Hijri-Gregorian Calendar)
-**Google Play:** [Your Google Play Store Link]
+**Google Play:** [[Your Google Play Store Link]](https://play.google.com/store/apps/details?id=com.alhamryApp.hijrimiladi_converter)
 
 ---
 
